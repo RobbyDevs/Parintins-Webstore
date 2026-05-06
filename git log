@@ -1,0 +1,16 @@
+[1mdiff --git a/index.html b/index.html[m
+[1mindex a601fcd..a25f575 100644[m
+[1m--- a/index.html[m
+[1m+++ b/index.html[m
+[36m@@ -7,7 +7,7 @@[m
+ </head>[m
+ <body>[m
+ [m
+[31m-    <h1>Loja Parintins</h1>[m
+[32m+[m[32m    <h1>Loja Parintins Artesanato Regional</h1>[m
+     <p>Venda de produtos regionais</p>[m
+     [m
+     <div>[m
+[1mdiff --git a/style.css b/style.css[m
+[1mdeleted file mode 100644[m
+[1mindex e69de29..0000000[m
